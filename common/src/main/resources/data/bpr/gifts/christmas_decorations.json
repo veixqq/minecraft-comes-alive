@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "item": "minecraft:snowball",
+      "age_group": "child",
+      "satisfaction_boost": 12
+    }
+  ],
+  "responses": {
+    "fail": "gift.bpr.decorations.fail",
+    "good": "gift.bpr.decorations.good",
+    "better": "gift.bpr.decorations.better",
+    "best": "gift.bpr.decorations.best"
+  },
+  "items": {
+    "minecraft:spruce_sapling": 12,
+    "#minecraft:candles": 10,
+    "minecraft:lantern": 10,
+    "minecraft:soul_lantern": 8,
+    "minecraft:glow_berries": 9,
+    "minecraft:red_wool": 8,
+    "minecraft:green_wool": 8,
+    "minecraft:white_wool": 6,
+    "minecraft:snow_block": 6,
+    "minecraft:snowball": 3
+  }
+}

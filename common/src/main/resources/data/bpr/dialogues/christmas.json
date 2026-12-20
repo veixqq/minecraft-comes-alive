@@ -1,0 +1,147 @@
+{
+  "silent": true,
+  "answers": [
+    {
+      "name": "wish",
+      "results": [
+        {
+          "baseChance": 0,
+          "conditions": [
+            {
+              "chance": 100000,
+              "memory": {
+                "id": "bpr_christmas_wish",
+                "var": "player",
+                "dividend": 1.0
+              }
+            }
+          ],
+          "actions": {
+            "next": "main",
+            "say": "christmas.wish.repeat"
+          }
+        },
+        {
+          "baseChance": 10,
+          "conditions": [
+            {
+              "chance": 5,
+              "personality": "upbeat"
+            },
+            {
+              "chance": 5,
+              "personality": "friendly"
+            },
+            {
+              "chance": 3,
+              "personality": "extroverted"
+            },
+            {
+              "chance": 5,
+              "mood": "overjoyed"
+            },
+            {
+              "chance": 3,
+              "mood": "happy"
+            }
+          ],
+          "actions": {
+            "next": "main",
+            "say": "christmas.wish.success",
+            "positive": 3,
+            "remember": {
+              "id": "bpr_christmas_wish",
+              "var": "player",
+              "time": 24000
+            }
+          }
+        },
+        {
+          "baseChance": 1,
+          "applyFatigue": true,
+          "conditions": [
+            {
+              "chance": 8,
+              "personality": "crabby"
+            },
+            {
+              "chance": 5,
+              "personality": "gloomy"
+            },
+            {
+              "chance": 4,
+              "mood": "depressed"
+            },
+            {
+              "chance": 3,
+              "mood": "sad"
+            }
+          ],
+          "actions": {
+            "next": "main",
+            "say": "christmas.wish.grumpy",
+            "remember": {
+              "id": "bpr_christmas_wish",
+              "var": "player",
+              "time": 24000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "want",
+      "results": [
+        {
+          "baseChance": 10,
+          "actions": {
+            "next": "main",
+            "say": "christmas.want.reply"
+          }
+        }
+      ]
+    },
+    {
+      "name": "plans",
+      "results": [
+        {
+          "baseChance": 10,
+          "actions": {
+            "next": "main",
+            "say": "christmas.plans.reply"
+          }
+        },
+        {
+          "baseChance": 0,
+          "conditions": [
+            {
+              "chance": 15,
+              "is_married": true
+            }
+          ],
+          "actions": {
+            "next": "main",
+            "say": "christmas.plans.married"
+          }
+        },
+        {
+          "baseChance": 0,
+          "conditions": [
+            {
+              "chance": 8,
+              "personality": "introverted"
+            },
+            {
+              "chance": 8,
+              "personality": "gloomy"
+            }
+          ],
+          "actions": {
+            "next": "main",
+            "say": "christmas.plans.alone"
+          }
+        }
+      ]
+    }
+  ]
+}

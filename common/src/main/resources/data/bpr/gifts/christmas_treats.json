@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "age_group": "child",
+      "satisfaction_boost": 10
+    },
+    {
+      "profession": "mca:guard",
+      "satisfaction_boost": -5
+    },
+    {
+      "trait": "diabetes",
+      "satisfaction_boost": -15
+    },
+    {
+      "tag": "mca:lactose",
+      "trait": "lactose_intolerance",
+      "satisfaction_boost": -30
+    },
+    {
+      "tag": "mca:gluten",
+      "trait": "coeliac_disease",
+      "satisfaction_boost": -30
+    }
+  ],
+  "responses": {
+    "fail": "gift.bpr.treats.fail",
+    "good": "gift.bpr.treats.good",
+    "better": "gift.bpr.treats.better",
+    "best": "gift.bpr.treats.best"
+  },
+  "items": {
+    "minecraft:cake": 24,
+    "minecraft:pumpkin_pie": 18,
+    "minecraft:cookie": 14,
+    "minecraft:honey_bottle": 14,
+    "minecraft:sweet_berries": 9,
+    "create:sweet_roll": 18,
+    "create:bar_of_chocolate": 16,
+    "create:chocolate_glazed_berries": 16,
+    "create:honeyed_apple": 15
+  }
+}

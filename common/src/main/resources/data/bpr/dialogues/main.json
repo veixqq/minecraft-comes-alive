@@ -1,0 +1,16 @@
+{
+  "silent": true,
+  "answers": [
+    {
+      "name": "christmas",
+      "priority": -1,
+      "results": [
+        {
+          "actions": {
+            "next": "christmas"
+          }
+        }
+      ]
+    }
+  ]
+}

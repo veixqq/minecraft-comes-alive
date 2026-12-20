@@ -1,0 +1,53 @@
+{
+  "silent": true,
+  "answers": [
+    {
+      "name": "christmas",
+      "results": [
+        {
+          "baseChance": 5,
+          "conditions": [
+            {
+              "chance": 5,
+              "personality": "upbeat"
+            },
+            {
+              "chance": 5,
+              "personality": "playful"
+            },
+            {
+              "chance": 3,
+              "personality": "friendly"
+            },
+            {
+              "chance": 6,
+              "age_group": "child"
+            }
+          ],
+          "actions": {
+            "next": "joke.christmas.success",
+            "positive": 4
+          }
+        },
+        {
+          "baseChance": 2,
+          "applyFatigue": true,
+          "conditions": [
+            {
+              "chance": 5,
+              "personality": "crabby"
+            },
+            {
+              "chance": 3,
+              "personality": "gloomy"
+            }
+          ],
+          "actions": {
+            "next": "joke.christmas.failed",
+            "negative": 1
+          }
+        }
+      ]
+    }
+  ]
+}

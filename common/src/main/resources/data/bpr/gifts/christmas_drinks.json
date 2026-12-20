@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "tag": "mca:lactose",
+      "trait": "lactose_intolerance",
+      "satisfaction_boost": -30
+    }
+  ],
+  "responses": {
+    "fail": "gift.bpr.drinks.fail",
+    "good": "gift.bpr.drinks.good",
+    "better": "gift.bpr.drinks.better",
+    "best": "gift.bpr.drinks.best"
+  },
+  "items": {
+    "minecraft:milk_bucket": 12,
+    "minecraft:cocoa_beans": 8,
+    "create:builders_tea": 16
+  }
+}

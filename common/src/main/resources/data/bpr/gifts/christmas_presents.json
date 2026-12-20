@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "age_group": "child",
+      "satisfaction_boost": 6
+    }
+  ],
+  "responses": {
+    "fail": "gift.bpr.presents.fail",
+    "good": "gift.bpr.presents.good",
+    "better": "gift.bpr.presents.better",
+    "best": "gift.bpr.presents.best"
+  },
+  "items": {
+    "minecraft:firework_rocket": 14,
+    "minecraft:goat_horn": 12,
+    "minecraft:spyglass": 12,
+    "minecraft:decorated_pot": 12,
+    "minecraft:note_block": 10
+  }
+}
